@@ -1,0 +1,4 @@
+# Keep LF so the scripts run directly when copied to Linux hosts
+* text=auto
+*.py text eol=lf
+*.md text eol=lf

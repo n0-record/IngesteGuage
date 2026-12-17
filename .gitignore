@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+
+# Profiler output (--csv / --json results)
+*.csv
+*.json
+
+# Local notes (not for the repo)
+Summary.md
